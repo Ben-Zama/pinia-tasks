@@ -20,6 +20,18 @@ See [Vite Configuration Reference](https://vite.dev/config/).
 npm install
 ```
 
+## Install json server
+
+```sh
+npm install json-server
+```
+
+## Run JSON on a aserver
+
+```sh
+json-server -w ./data/db.json
+```
+
 ### Compile and Hot-Reload for Development
 
 ```sh
