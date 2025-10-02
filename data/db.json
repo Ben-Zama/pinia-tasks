@@ -1,0 +1,49 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Take what belongs to ceasar",
+      "isFav": true
+    },
+    {
+      "id": "2",
+      "title": "Bite the hands that feeds me",
+      "isFav": false
+    },
+    {
+      "id": "3",
+      "title": "Kill two birds with one stone",
+      "isFav": false
+    },
+    {
+      "id": "4",
+      "title": "let the cat out of the bag",
+      "isFav": false
+    },
+    {
+      "id": "5",
+      "title": "See what an elder on Iroko tree can't see",
+      "isFav": true
+    },
+    {
+      "id": "6",
+      "title": "Count my chickens before they hatch",
+      "isFav": false
+    },
+    {
+      "id": "7",
+      "title": "Have my cake and eat it",
+      "isFav": false
+    },
+    {
+      "id": "8",
+      "title": "Build Rome in a day",
+      "isFav": true
+    },
+    {
+      "id": "9",
+      "title": "Put all my eggs in one basket",
+      "isFav": false
+    }
+  ]
+}
